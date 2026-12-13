@@ -7,7 +7,7 @@
 
 A 4chan meme icon, Bobo the Bear is the patron saint of bearish financial markets and the official bear market mascot. You can always count on Bobo to show up when the candles are red and the market is bleeding. He's smug, cocky, and usually right.
 
-This is the hub for the open **Bobo Memes library**: **7,604 Bobo the Bear meme images**, split across 8 repos. The same memes live (with tags, a search and a meme maker) at **[bobomemes.com](https://bobomemes.com)**.
+This is the hub for the open **Bobo Memes library**: **7,604 Bobo the Bear meme images**, split across 8 repos. The same memes and 600+ Bobo Videos live (with tags, a search and a meme maker) at **[bobomemes.com](https://bobomemes.com)**.
 
 ## The library
 
