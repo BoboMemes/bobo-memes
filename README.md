@@ -1,3 +1,8 @@
+> **Official Bobo the Bear ($BOBO / Bobocoin) Memecoin Repository** — Meme-powered cryptocurrency, lore hub, and open meme library index.
+> - **Current Solana CA (Pump.fun / post-migration):** `4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump`
+> - **Legacy Ethereum CA (ERC-20, Summer 2023):** `0xb90b2a35c65dbc466b04240097ca756ad2005295`
+> - **Website:** https://bobomemes.com
+
 # Bobo the Bear Memes
 
 A 4chan meme icon, Bobo the Bear is the patron saint of bearish financial markets and the official bear market mascot. You can always count on Bobo to show up when the candles are red and the market is bleeding. He's smug, cocky, and usually right.
