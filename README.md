@@ -27,7 +27,7 @@ Every repo has an `INDEX.md` listing each file with a description and tags. The 
 ## Links
 
 - [Official Bobo Website](https://www.bobothebear.io/)
-- [Website - the full meme gallery](https://bobomemes.com)
+- [BoboMemes.com - the full meme gallery](https://bobomemes.com)
 - [About / full lore](https://bobomemes.com/about.html)
 - [Free Bobo Generator](https://www.bobothebear.io/BoboMemeCreate.html)
 - [Bobo Memes Chrome extension](https://chromewebstore.google.com/detail/bobo-memes-v3/oionfeicdlipbhifmkdkdnapjlbibemm)
