@@ -26,11 +26,13 @@ Every repo has an `INDEX.md` listing each file with a description and tags. The 
 
 ## Links
 
+- [Official Bobo Website](https://www.bobothebear.io/)
 - [Website - the full meme gallery](https://bobomemes.com)
 - [About / full lore](https://bobomemes.com/about.html)
 - [Free Bobo Generator](https://www.bobothebear.io/BoboMemeCreate.html)
 - [Bobo Memes Chrome extension](https://chromewebstore.google.com/detail/bobo-memes-v3/oionfeicdlipbhifmkdkdnapjlbibemm)
 - [Bobo on X](https://x.com/bobocouncil)
+- [Bobo Dev](https://x.com/rekt_tekashi)
 - [Bobo Council on Telegram](https://t.me/bobocouncil)
 - [Bobo on GIPHY](https://giphy.com/BoboMemes)
 - [$BOBO coin links](https://linktr.ee/bobothebear)
